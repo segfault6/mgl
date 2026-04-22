@@ -1,0 +1,1 @@
+/usr/sbin/cc -Wl,--dependency-file=CMakeFiles/mgl2.dir/link.d CMakeFiles/mgl2.dir/libs/src/glad.c.o CMakeFiles/mgl2.dir/src/main.c.o -o mgl2  -lglfw -lm

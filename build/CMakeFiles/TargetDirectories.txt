@@ -1,0 +1,3 @@
+/home/lain/pp/c/opengl/mgl2/build/CMakeFiles/mgl2.dir
+/home/lain/pp/c/opengl/mgl2/build/CMakeFiles/edit_cache.dir
+/home/lain/pp/c/opengl/mgl2/build/CMakeFiles/rebuild_cache.dir

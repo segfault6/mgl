@@ -1054,4 +1054,32 @@ void mglDarawEndlessGrid()
     ;
 }
 
+const char *PRIVATE_DEFAULT_vertex_shader_source = 
+"#version 440 core\n"
+"layout (location = 0) in vec3 InPos;\n"
+"layout (location = 1) in vec4 InColor;\n"
+"layout (location = 2) in vec2 InTexCoords;\n"
+"out vec4 color;\n"
+"out vec2 texCoords;\n"
+"uniform mat4 model;\n"
+"uniform mat4 view;\n"
+"uniform mat4 proj;\n"
+"void main() {\n"
+"   gl_Position = vec4(InPos, 1.0);\n"
+"   color = InColor;\n"
+"   texCoords = InTexCoords;\n"
+"}"
+;
+
+const char *PRIVATE_DEFAULT_frag_shader_source =
+"#version 440 core\n"
+"in vec4 color;\n"
+"out vec4 fragColor;\n"
+"void main() {\n"
+"   fragColor = color;\n"
+"}\n"
+;
+
+#define MGL_COMPILE_DEFAULT_SHADER() mglCompileShaderProgram(PRIVATE_DEFAULT_vertex_shader_source, PRIVATE_DEFAULT_frag_shader_source)
+
 #endif//MGL_C_
